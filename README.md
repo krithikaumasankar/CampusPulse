@@ -1,183 +1,192 @@
-# CampusPulse – Campus Opportunity and Achievement Management System
+# CampusPulse
+### Campus Opportunity and Achievement Management System
 
-\<p align="center">   \<strong>A Centralized Platform for Campus Opportunities, Activities and Student Achievements\</strong> \</p>
+**Bringing Campus Opportunities, Activities and Student Achievements Together.**
 
-\<p align="center">   \<img src="docs/images/campuspulse-banner.png" alt="CampusPulse Banner" width="850"> \</p>
+---
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Java-Swing-orange?logo=java](https://img.shields.io/badge/Java-Swing-orange?logo=java)" alt="Java">
-&#x20; \<img src="[https://img.shields.io/badge/Database-Oracle-red?logo=oracle](https://img.shields.io/badge/Database-Oracle-red?logo=oracle)" alt="Oracle">
-&#x20; \<img src="[https://img.shields.io/badge/Connectivity-JDBC-blue](https://img.shields.io/badge/Connectivity-JDBC-blue)" alt="JDBC">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Academic-green](https://img.shields.io/badge/Project-Academic-green)" alt="Academic Project">
-\</p>
+## 1. About the Project
 
-## 📌 About the Project
+CampusPulse is a Java-based desktop application developed to centralize campus opportunities, activities, event registrations and student achievements in a single platform.
 
-CampusPulse is a role-based desktop application designed to bring campus opportunities, event registrations, certificates, achievements and club activities together in one centralized platform.
+In colleges, information about hackathons, workshops, competitions, club activities and other opportunities is often shared through different communication channels. Students may find it difficult to identify relevant opportunities, keep track of registration deadlines and maintain records of their participation and certificates.
 
-Students often receive information about hackathons, workshops, internships, competitions and other campus events through different communication channels. Keeping track of registration deadlines, participation and certificates becomes difficult.
+CampusPulse addresses this problem by providing a centralized platform where students can explore opportunities, register for activities and maintain their achievement records.
 
-CampusPulse addresses this problem by providing a common platform where students can explore opportunities, manage registrations and maintain their achievement records.
+The system provides separate functionalities for three user roles: **Student, Office Bearer and Admin**, ensuring organized access and efficient management of campus activities.
 
-The application provides separate access and functionalities for Students, Office Bearers and Admins.
+## 2. Problem Statement
 
-## 🎯 Objectives
+Students receive information about various campus opportunities through multiple emails and communication channels. This makes it difficult to:
 
-- Centralize campus opportunities and activities.
+- Identify opportunities relevant to their interests and academic year.
+- Keep track of event details and registration deadlines.
+- Maintain records of registered activities and participation.
+- Store and access certificates and achievements in one place.
+- Receive organized information about club activities.
+
+CampusPulse aims to simplify these activities through a centralized and role-based management system.
+
+## 3. Objectives
+
+- Provide a centralized platform for campus opportunities and activities.
 - Help students discover and register for relevant events.
 - Maintain student registration and participation records.
-- Provide a centralized record of certificates and achievements.
-- Enable club office bearers to submit activities and notices.
-- Introduce a two-level approval process for club requests.
-- Help faculty manage participation and verify student achievements.
+- Organize certificates and achievement details.
+- Enable Office Bearers to manage their respective club activities.
+- Provide faculty with facilities to manage activities and verify achievements.
+- Introduce a structured approval mechanism for club-related requests.
 
-## ✨ Key Features
+## 4. Modules and Key Features
 
-### 👨‍🎓 Student Module
+### 4.1 Student Module
 
-- Role-based login and registration.
-- Student dashboard.
-- Browse and search opportunities.
-- Filter activities by category.
+The Student Module allows students to access and manage campus-related opportunities and personal achievements.
+
+Key functionalities:
+
+- Student registration and login.
+- Personalized student dashboard.
+- Browse and explore opportunities and activities.
 - View activity details and registration deadlines.
-- Register for activities.
-- Track registered activities.
-- Upload certificates and achievements.
-- View verified achievements.
-- Browse college clubs and organizations.
-- Manage personal profile, interests and skills.
+- Register for available activities.
+- Track personal registrations.
+- Upload certificates and achievement details.
+- View certificate verification status.
+- Manage personal profile and interests.
 
-### 🏛️ Office Bearer Module
+### 4.2 Office Bearer Module
 
-- Access all student functionalities.
-- Dedicated Manage Club section.
-- Submit activities and club notices.
-- Manage activities belonging to the registered club.
+The Office Bearer Module provides additional club management facilities while retaining the common student functionalities.
+
+Key functionalities:
+
+- Access student dashboard functionalities.
+- Manage activities and notices for the assigned club.
+- Submit club activities and announcements.
+- View submitted activity details.
 - Track approval status and faculty remarks.
 
-**Note:** An Office Bearer can submit activities and notices only for their assigned club.
+**Club-specific restriction:** An Office Bearer can create and manage activities only for the club assigned during registration. They cannot publish activities on behalf of other clubs.
 
-### 👩‍🏫 Admin Module
+### 4.3 Admin Module
 
-The Admin role has three categories:
+The Admin Module provides administrative facilities for managing students, activities, certificates and club-related requests.
 
-**1. IE Faculty**
+It includes the following responsibilities:
 
-- Manage students and office bearers.
-- Manage activities.
-- View registrations and participation.
-- Verify student certificates.
-- Approve or reject certificates with remarks.
+**IE Faculty**
+- Manage student and Office Bearer records.
+- Manage campus activities.
+- View activity registrations and participation details.
+- Verify student certificates and achievements.
+- Approve or reject submitted certificates with remarks.
 
-**2. Faculty In-charge**
-
+**Faculty In-charge**
 - Review club activity and notice requests.
-- Approve or reject requests.
-- Provide remarks.
+- Approve or reject submitted requests.
+- Provide remarks for the submitted requests.
 
-**3. HOD**
+**Head of the Department (HOD)**
+- Review requests forwarded after Faculty In-charge approval.
+- Provide the final approval or rejection.
+- Add remarks regarding club requests.
 
-- Review requests after the Faculty In-charge.
-- Approve or reject club requests.
-- Provide remarks.
+## 5. Unique Feature – Two-Level Club Approval
 
-### 🔐 Security Features
+One of the important features of CampusPulse is its structured approval process for club activities and notices.
 
-- Password hashing using PBKDF2.
-- Unique email and register number validation.
-- Password strength validation.
-- Role-based access control.
-- Security question-based password recovery.
-- Input validation and user feedback.
+Unlike a basic event management system where club activities can be published directly, CampusPulse introduces two levels of faculty verification.
 
-## 🔄 Club Approval Workflow
+**Approval Process:**
 
-CampusPulse follows a two-level approval process for club activities and notices.
+1. The Office Bearer submits an activity or notice for their assigned club.
+2. The request is forwarded to the Faculty In-charge.
+3. The Faculty In-charge reviews and approves or rejects the request.
+4. Approved requests are forwarded to the HOD.
+5. The HOD performs the final review.
+6. Only requests approved at both levels become available to students.
 
-1. The Office Bearer submits an activity or notice.
-2. The request is sent to the Faculty In-charge.
-3. The Faculty In-charge approves or rejects the request.
-4. The HOD reviews the request.
-5. The activity or notice becomes visible to students only after both approvals.
+This process helps maintain proper faculty supervision and organized club activity management.
 
-## 🛠️ Technology Stack
+## 6. Technology Stack
 
-| Component             | Technology      |
-| --------------------- | --------------- |
-| Programming Language  | Java            |
-| Frontend              | Java Swing      |
-| Database              | Oracle Database |
-| Database Connectivity | JDBC            |
-| Password Security     | PBKDF2          |
-| IDE                   | Eclipse IDE     |
-| JDK                   | JDK 8 and above |
+| Component | Technology |
+|---|---|
+| Programming Language | Java |
+| Graphical User Interface | Java Swing |
+| Database | Oracle Database |
+| Database Connectivity | JDBC |
+| Password Hashing | PBKDF2 |
+| Development Environment | Eclipse IDE |
 
-## 🏗️ System Architecture
+## 7. System Architecture
 
-CampusPulse follows a desktop application architecture.
+CampusPulse follows a layered desktop application architecture in which the user interface communicates with the application logic, which interacts with the Oracle database through JDBC.
 
 ```text
-       USER
-         |
-         v
-   JAVA SWING UI
-         |
-         v
-   APPLICATION LOGIC
-         |
-         v
-       JDBC
-         |
-         v
-   ORACLE DATABASE
+          USER
+            |
+            v
+      JAVA SWING
+      USER INTERFACE
+            |
+            v
+    APPLICATION LOGIC
+            |
+            v
+          JDBC
+            |
+            v
+     ORACLE DATABASE
 ```
 
-## 🗄️ Database Design
+### Architecture Components
 
-The application uses Oracle Database to maintain user information, academic details, activities, registrations, certificates and club approval records.
+- **Presentation Layer:** Provides the graphical interface using Java Swing.
+- **Application Layer:** Handles user authentication, validations, activity management and other application operations.
+- **Database Connectivity Layer:** Uses JDBC to communicate with Oracle Database.
+- **Database Layer:** Stores user details, academic information, activities, registrations and achievement records.
 
-Major database tables include:
+## 8. Database Management
 
-- USERS
-- STUDENT_DETAILS
-- OFFICE_BEARER_DETAILS
-- ADMIN_DETAILS
-- ACTIVITY
-- REGISTRATION
-- STUDENT_RECORD
-- CLUB
-- CLUB_NOTICE
-- CLUB_APPROVAL
-- STUDENT_INTERESTS
-- STUDENT_SKILLS
+CampusPulse uses Oracle Database to maintain structured information about users and application activities.
 
-## 📸 Application Screenshots
+The database includes separate tables for:
 
-Screenshots of the application will be added here.
+- User information.
+- Student details.
+- Office Bearer details.
+- Admin details.
+- Activities and registrations.
+- Student records and achievements.
+- Club-related information and approval records.
 
-| Module                  | Preview                                        |
-| ----------------------- | ---------------------------------------------- |
-| Login                   | `docs/screenshots/login.png`                   |
-| Registration            | `docs/screenshots/registration.png`            |
-| Student Dashboard       | `docs/screenshots/student-dashboard.png`       |
-| Opportunities           | `docs/screenshots/opportunities.png`           |
-| Achievements            | `docs/screenshots/achievements.png`            |
-| Office Bearer Dashboard | `docs/screenshots/office-bearer-dashboard.png` |
-| Manage Club             | `docs/screenshots/manage-club.png`             |
-| Admin Dashboard         | `docs/screenshots/admin-dashboard.png`         |
+Primary keys and foreign keys are used to maintain relationships between relevant records.
 
-## ⚙️ Installation and Setup
+## 9. Security Features
+
+- Password hashing using PBKDF2.
+- Role-based authentication and access control.
+- Validation of user registration details.
+- Duplicate email and register number checking.
+- Password confirmation and minimum-length validation.
+- Security question-based password recovery.
+
+## 10. Installation and Execution
 
 ### Prerequisites
 
-- JDK 8 or above.
+Before running the application, ensure that the following are available:
+
+- Java Development Kit (JDK).
 - Eclipse IDE.
 - Oracle Database.
 - Oracle JDBC Driver.
 
-### Steps to Run
+### Setup Instructions
 
-1. Clone this repository.
+1. Download or clone the CampusPulse repository.
 
    ```bash
    git clone https://github.com/YOUR-USERNAME/CampusPulse.git
@@ -185,56 +194,56 @@ Screenshots of the application will be added here.
 
 2. Open Eclipse IDE.
 
-3. Import the project into Eclipse as an existing Java project.
+3. Import the downloaded project into Eclipse.
 
-4. Configure the Oracle Database connection in the database connection class.
+4. Configure the Oracle database connection in the database connection class.
 
-5. Add the Oracle JDBC driver to the project build path.
+5. Add the Oracle JDBC driver to the project's build path.
 
-6. Execute the database creation scripts.
+6. Execute the provided SQL scripts to create the required database tables.
 
-7. Configure the required database credentials.
+7. Configure the database connection credentials securely.
 
-8. Run the main application class.
+8. Run the application's main class to launch CampusPulse.
 
-**Note:** The actual project structure and database scripts should be checked before following these instructions. Do not upload real database passwords or administrative access codes.
+## 11. Future Enhancements
 
-## 🧪 Testing
+The following features can be considered for future development:
 
-The project report documents positive and negative test cases covering:
+- Survey creation and response management.
+- Email notifications for important deadlines and approvals.
+- Advanced activity filtering based on student interests.
+- Web-based and mobile application support.
+- Enhanced reporting and participation analytics.
 
-- Student and Admin login.
-- User registration.
-- Invalid password validation.
-- Duplicate register number validation.
-- Activity registration.
-- Certificate verification.
-- Two-level club approval.
+## 12. Project Team
 
-## 🚀 Future Enhancements
+**Project Contributors**
 
-- Admin survey management and participation reports.
-- Email or mobile notifications for deadlines and approvals.
-- Web-based or mobile application.
-- Additional security for stored security-question answers.
+- Krithika U
+- Priyadharshini S
 
-## 👩‍💻 Project Contributors
-
-**Krithika U**
-**Priyadharshini S**
-
-Department of Computer Science and Engineering
+**Department of Computer Science and Engineering**  
 Mepco Schlenk Engineering College, Sivakasi.
 
-## 🎓 Project Information
+## 13. Project Information
 
-- **Project:** Mini Project – I
-- **Course Code:** 23CS354
-- **Academic Year:** 2026–2027
-- **Semester:** Third Semester
+| Detail | Information |
+|---|---|
+| Project Name | CampusPulse |
+| Project Type | Academic Mini Project |
+| Course Code | 23CS354 |
+| Academic Year | 2026–2027 |
+| Semester | Third Semester |
+| Programming Language | Java |
+| Database | Oracle |
 
 ---
 
-\<p align="center">
-&#x20; \<strong>CampusPulse – Bringing Campus Opportunities and Achievements Together.\</strong>
-\</p>
+<p align="center">
+
+**CampusPulse**
+
+*Centralizing Opportunities. Organizing Activities. Celebrating Achievements.*
+
+</p>
