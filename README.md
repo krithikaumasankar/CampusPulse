@@ -4,9 +4,13 @@
 
 ### Campus Opportunity and Achievement Management System
 
-A centralized desktop application that helps students discover campus opportunities, participate in activities, and maintain their achievements — all in one place.
+*A centralized desktop application that helps students discover campus opportunities, participate in activities, and maintain their achievements — all in one place.*
 
-**Java Swing · Oracle Database · JDBC**
+<br/>
+
+![Java Swing](https://img.shields.io/badge/Java%20Swing-Desktop%20UI-orange?style=for-the-badge&logo=java&logoColor=white)
+![Oracle Database](https://img.shields.io/badge/Oracle-Database-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![JDBC](https://img.shields.io/badge/JDBC-Connectivity-007396?style=for-the-badge&logo=java&logoColor=white)
 
 </div>
 
@@ -134,6 +138,14 @@ This process ensures that club-related activities are reviewed before being made
 
 ## 🧰 Technology Stack
 
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white)
+
+</div>
+
 | Technology | Purpose |
 |---|---|
 | Java | Core application development |
@@ -154,7 +166,7 @@ flowchart TD
     C --> D[("Oracle Database")]
 ```
 
-**Architecture Components**
+### Architecture Components
 
 1. **User Interface:** Provides screens and forms for Students, Office Bearers, and Admins.
 2. **Application Logic:** Handles authentication, role-based operations, activity management, and validations.
@@ -231,6 +243,8 @@ Mepco Schlenk Engineering College, Sivakasi.
 
 <div align="center">
 
-**CampusPulse — Bringing Campus Opportunities Together**
+### CampusPulse
+
+**Bringing Campus Opportunities Together**
 
 </div>
