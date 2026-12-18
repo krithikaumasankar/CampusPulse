@@ -1,18 +1,13 @@
- <div align="center">
-
 # CampusPulse
-
 ### Campus Opportunity and Achievement Management System
 
 *A centralized desktop application that helps students discover campus opportunities, participate in activities, and maintain their achievements — all in one place.*
 
-<br/>
-
-![Java Swing](https://img.shields.io/badge/Java%20Swing-Desktop%20UI-orange?style=for-the-badge&logo=java&logoColor=white)
-![Oracle Database](https://img.shields.io/badge/Oracle-Database-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![JDBC](https://img.shields.io/badge/JDBC-Connectivity-007396?style=for-the-badge&logo=java&logoColor=white)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java%20Swing-Desktop%20UI-orange?style=for-the-badge&logo=java&logoColor=white" alt="Java Swing"/>
+  <img src="https://img.shields.io/badge/Oracle-Database-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Database"/>
+  <img src="https://img.shields.io/badge/JDBC-Connectivity-007396?style=for-the-badge&logo=java&logoColor=white" alt="JDBC"/>
+</p>
 
 ---
 
@@ -22,15 +17,17 @@
 - [Problem Statement](#-problem-statement)
 - [Objectives](#-objectives)
 - [Key Features](#-key-features)
+- [Application Preview](#-application-preview)
 - [User Modules](#-user-modules)
 - [Club Activity Approval Workflow](#-club-activity-approval-workflow)
 - [Technology Stack](#-technology-stack)
 - [System Architecture](#-system-architecture)
 - [Database Overview](#-database-overview)
 - [Security](#-security)
+- [Project Structure](#-project-structure)
 - [Running the Project](#-running-the-project)
 - [Future Enhancements](#-future-enhancements)
-- [Project Contributor](#-project-contributor)
+- [Project Team](#-project-team)
 
 ---
 
@@ -68,6 +65,36 @@ A centralized system is needed to organize these details and simplify the proces
 | Club-Based Submission | Office Bearers can submit activities only for their assigned clubs. |
 | Approval Workflow | Club activity requests go through Faculty In-charge and HOD approval. |
 | Administrative Management | Admins can manage students, activities, registrations, and records. |
+
+## 🖥️ Application Preview
+
+The following screenshots provide a glimpse of the CampusPulse application and its role-based dashboards.
+
+### Student Dashboard
+
+<p align="center">
+  <img src="screenshots/Student_Dashboard.png" alt="CampusPulse Student Dashboard" width="85%"/>
+</p>
+
+### Opportunities and Activities
+
+<p align="center">
+  <img src="screenshots/Opportunities_Activities_Page.png" alt="Opportunities and Activities Page" width="85%"/>
+</p>
+
+### Office Bearer Dashboard
+
+<p align="center">
+  <img src="screenshots/Office_Bearer_Dashboard.png" alt="CampusPulse Office Bearer Dashboard" width="85%"/>
+</p>
+
+### Admin Dashboard
+
+<p align="center">
+  <img src="screenshots/Admin_Dashboard.png" alt="CampusPulse Admin Dashboard" width="85%"/>
+</p>
+
+*Explore the [screenshots folder](screenshots/) to view all 18 application screenshots.*
 
 ## 👥 User Modules
 
@@ -116,35 +143,33 @@ Faculty In-charge Review
       v
    Approved?
     /     \
-  No       Yes
-  |         |
-  v         v
-Remarks   HOD Review
-Sent         |
-             v
-          Approved?
-           /     \
-         No       Yes
-         |         |
-         v         v
-       Remarks   Activity
-       Sent      Published
-                   |
-                   v
-             Visible to Students
+   No     Yes
+   |       |
+   v       v
+Remarks  HOD Review
+Sent       |
+           v
+        Approved?
+         /     \
+        No     Yes
+        |       |
+        v       v
+      Remarks  Activity
+      Sent     Published
+                  |
+                  v
+            Visible to Students
 ```
 
 This process ensures that club-related activities are reviewed before being made available to students.
 
 ## 🧰 Technology Stack
 
-<div align="center">
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle"/>
+  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white" alt="Eclipse"/>
+</p>
 
 | Technology | Purpose |
 |---|---|
@@ -190,7 +215,7 @@ The main database areas include:
 | Student Records | Maintains achievement and certificate records. |
 | Surveys | Supports survey-related data structures. |
 
-*Note: The table names and database structure should be checked against the final SQL scripts included in the repository.*
+*Refer to the [database folder](database/) for the SQL scripts and database documentation.*
 
 ## 🔐 Security
 
@@ -198,6 +223,41 @@ The main database areas include:
 - Password hashing using PBKDF2.
 - Input validation during registration and login.
 - JDBC-based database connectivity.
+
+## 📁 Project Structure
+
+```text
+CampusPulse/
+│
+├── database/
+│   ├── 01_create_tables.sql
+│   ├── 02_add_constraints.sql
+│   ├── 03_insert_sample_data.sql
+│   ├── 04_useful_queries.sql
+│   ├── 99_drop_all_tables_OPTIONAL.sql
+│   └── README.md
+│
+├── docs/
+│   ├── Project_Report.pdf
+│   ├── Class_Diagram.png
+│   ├── Use_Case_Diagram.png
+│   ├── Functional_Decomposition_Diagram.png
+│   ├── System_Flowchart.png
+│   └── README.md
+│
+├── screenshots/
+│   ├── Application screenshots
+│   └── README.md
+│
+├── src/
+│   ├── campuspulse/
+│   │   └── Java source files
+│   └── images/
+│       └── Application image resources
+│
+├── .gitignore
+└── README.md
+```
 
 ## ▶️ Running the Project
 
@@ -217,9 +277,9 @@ Make sure the following are available:
 3. Open Eclipse IDE.
 4. Select **File → Import → Existing Projects into Workspace**.
 5. Choose the extracted project folder and complete the import.
-6. Configure the Oracle database connection details in the project.
+6. Configure your Oracle database connection details in the project.
 7. Ensure the Oracle JDBC driver is added to the project's build path.
-8. Execute the required database SQL scripts.
+8. Execute the required database SQL scripts in the correct order.
 9. Run the application's main class from Eclipse.
 
 **Important:** Configure your own database connection details before running the application. Do not upload real database passwords or other credentials to GitHub.
@@ -232,19 +292,20 @@ Make sure the following are available:
 - Expanded survey management features.
 - Additional dashboard customization.
 
-## 👩‍💻 Project Contributor
+## 👩‍💻 Project Team
 
-**Krithika U**
+**Krithika U**  
+**Priyadarshini S**
 
 Department of Computer Science and Engineering  
 Mepco Schlenk Engineering College, Sivakasi.
 
+**Implementation and GitHub Documentation:** Krithika U
+
 ---
 
-<div align="center">
-
-### CampusPulse
-
-**Bringing Campus Opportunities Together**
-
-</div>
+<p align="center">
+  <b>CampusPulse</b>
+  <br/>
+  <i>Bringing Campus Opportunities Together</i>
+</p>
