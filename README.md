@@ -1,4 +1,5 @@
 # CampusPulse
+
 ### Campus Opportunity and Achievement Management System
 
 *A centralized desktop application that helps students discover campus opportunities, participate in activities, and maintain their achievements — all in one place.*
@@ -73,25 +74,25 @@ The following screenshots provide a glimpse of the CampusPulse application and i
 ### Student Dashboard
 
 <p align="center">
-  <img src="screenshots/Student_Dashboard.png" alt="CampusPulse Student Dashboard" width="85%"/>
+  <img src="screenshots/Student_Dashboard.png" alt="CampusPulse Student Dashboard" width="100%"/>
 </p>
 
 ### Opportunities and Activities
 
 <p align="center">
-  <img src="screenshots/Opportunities_Activities_Page.png" alt="Opportunities and Activities Page" width="85%"/>
+  <img src="screenshots/Opportunities_Activities_Page.png" alt="Opportunities and Activities Page" width="100%"/>
 </p>
 
 ### Office Bearer Dashboard
 
 <p align="center">
-  <img src="screenshots/Office_Bearer_Dashboard.png" alt="CampusPulse Office Bearer Dashboard" width="85%"/>
+  <img src="screenshots/Office_Bearer_Dashboard.png" alt="CampusPulse Office Bearer Dashboard" width="100%"/>
 </p>
 
 ### Admin Dashboard
 
 <p align="center">
-  <img src="screenshots/Admin_Dashboard.png" alt="CampusPulse Admin Dashboard" width="85%"/>
+  <img src="screenshots/Admin_Dashboard.png" alt="CampusPulse Admin Dashboard" width="100%"/>
 </p>
 
 *Explore the [screenshots folder](screenshots/) to view all 18 application screenshots.*
